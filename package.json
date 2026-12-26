@@ -1,6 +1,6 @@
 {
   "name": "hyoo_toys",
-  "version": "0.0.20261225143503",
+  "version": "0.0.20261226140006",
   "exports": {
     "node": {
       "import": "./node.mjs",
